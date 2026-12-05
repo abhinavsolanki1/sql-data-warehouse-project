@@ -1,0 +1,35 @@
+
+# Visual Studio
+.vs/
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Credentials and environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# SQL Server database files
+*.mdf
+*.ldf
+*.bak
+*.trn
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Mac-specific setup containing local credentials
+00_setup/mac-docker/
